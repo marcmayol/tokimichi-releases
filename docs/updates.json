@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.29.0",
-  "url": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.29.0/tokimichi-v0.29.0.apk",
-  "sha256": "6189a3db0c10ff535fa9c10bc174560c9b3fec6bcc66633cf10e95d6aec62891",
-  "notas": "Al crear tu álbum puedes elegir entre «Álbum vertical», que se lee bajando, y «Álbum horizontal», que se pasa de lado. En PDF, el horizontal lleva dos diapositivas por página.",
+  "versionCode": 55,
+  "versionName": "0.30.0",
+  "url": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.30.0/tokimichi-v0.30.0.apk",
+  "sha256": "fbcbaeb2575a16c4688d423f2b624c88929b503c0a5260fc6ba4adf9cd6013c7",
+  "notas": "Toca la hora de un momento para plegarlo y llegar antes al siguiente. «Añadir a este día» está ahora arriba, justo debajo del nombre del día.",
   "check_horas": 24
 }
