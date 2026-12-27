@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "0.28.0",
-  "url": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.28.0/tokimichi-v0.28.0.apk",
-  "sha256": "bccdb802f55f7cb5064222251fcbd08c54f033d528090509fc693a51303bb0b8",
-  "notas": "El álbum continuo ahora baja, para leerlo mejor en el móvil, y se comparte en un PDF vertical. Puedes elegir su fondo: claro, oscuro, arena, madera, flores, mar, noche o una foto tuya. La ubicación ya no sale en el álbum ni en el montaje, salvo que la actives. Los viajes a Disneyland tienen su propia foto.",
+  "versionCode": 54,
+  "versionName": "0.29.0",
+  "url": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.29.0/tokimichi-v0.29.0.apk",
+  "sha256": "6189a3db0c10ff535fa9c10bc174560c9b3fec6bcc66633cf10e95d6aec62891",
+  "notas": "Al crear tu álbum puedes elegir entre «Álbum vertical», que se lee bajando, y «Álbum horizontal», que se pasa de lado. En PDF, el horizontal lleva dos diapositivas por página.",
   "check_horas": 24
 }
